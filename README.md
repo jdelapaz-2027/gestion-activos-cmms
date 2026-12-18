@@ -71,7 +71,7 @@ docs/              sitio generado para GitHub Pages (incluye .nojekyll)
 
 Tolerancias: conteos y decisiones exactos; sumas y cortes 0,000001; dinero 1 CLP.
 
-**Diferencia conocida con el Excel del grupo:** el Excel conserva las 106 OT con fin anterior al inicio (1.587 tratados); la plataforma las excluye según la guía P01 (1.481). La cohorte, los indicadores, la criticidad, el backlog, el programa y la economía coinciden.
+**Regla común con el Excel del grupo:** ambos excluyen las 106 OT con fin anterior al inicio (P01): 1.587 recibidos → 1.481 tratados. Todos los controles de la vista Validación coinciden.
 
 Para cambiar de caso: reemplazar los CSV de `public/data/` y crear un JSON de referencia con el formato de `public/referencia/caso02.json` usando los valores de su Excel validado (se puede cargar desde la vista Validación sin recompilar). En `tests/` agregar una carpeta de referencia equivalente.
 

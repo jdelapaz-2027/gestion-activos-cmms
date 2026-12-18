@@ -17,14 +17,10 @@ const lote = runEngine(src, { aplicarLote: true });
 const tol = (k: string) => (k.includes('CLP') ? TOL_CLP : k.includes('_h') ? TOL_H : 0);
 
 describe('Caso del grupo vs Excel', () => {
-  it('controles base coinciden (salvo tratados: regla distinta documentada)', () => {
+  it('controles base coinciden con el Excel (incluido tratados = 1.481, regla P01)', () => {
     const c = controlesGenerales(base);
-    for (const [k, v] of Object.entries(REF.base as Record<string, number>)) {
-      if (k === 'tratados') continue;
-      expect(Math.abs((c[k] as number) - v), k).toBeLessThanOrEqual(tol(k));
-    }
-    // La plataforma excluye las 106 OT con fin < inicio (guía P01); el Excel las conserva.
-    expect(c.tratados).toBe(REF.base.brutos - REF.base.excluidos_cronologia);
+    for (const [k, v] of Object.entries(REF.base as Record<string, number>)) expect(Math.abs((c[k] as number) - v), k).toBeLessThanOrEqual(tol(k));
+    expect(c.tratados).toBe(1481);
   });
   it('base + lote coincide con la predicción del Excel', () => {
     const c = controlesGenerales(lote);

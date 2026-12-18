@@ -137,7 +137,7 @@ export function Validacion({ c }: { c: Ctx }) {
           <li>Denominador</li>
           <li>Presentación y redondeo</li>
         </ol>
-        <p className="muted">Diferencia conocida con el Excel del grupo: «tratados» y las cifras que dependen de él. El Excel conserva las 106 OT con fin anterior a inicio y la plataforma las excluye, como indica la guía (P01). No afecta la cohorte, porque son preventivas o predictivas.</p>
+        <p className="muted">Regla común con el Excel del grupo: las 106 OT con fin anterior a inicio se excluyen de la base tratada (P01), por lo que «tratados» = 1.481. No afectan la cohorte, porque son preventivas o predictivas.</p>
       </Card>
     </div>
   );
