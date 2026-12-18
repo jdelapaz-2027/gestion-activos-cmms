@@ -1,0 +1,18 @@
+﻿Modo_falla,Avisos,Detencion_h,Costo_CLP,Detencion_media_h,Cuadrante_Jack_Knife
+Fuga de aire,144,202.8,43857400,1.4083333333333334,Frecuente
+Falla de posicionamiento,98,391.6,88440000,3.995918367346939,Frecuente
+Pérdida de caudal,89,309.9,54510000,3.482022471910112,Frecuente
+Bajo intercambio térmico,73,494.2,49207200,6.76986301369863,Frecuente y prolongado
+Desbalance de corriente,57,131.3,44410000,2.303508771929825,Frecuente
+Obstrucción de impulsor,49,927.3,68423000,18.924489795918365,Frecuente y prolongado
+Falla de aislamiento,36,283.1,280270000,7.86388888888889,Frecuente y prolongado
+Fuga sello mecánico,16,81.5,18860000,5.09375,Prolongado
+Cavitación,7,47.2,7960000,6.742857142857143,Prolongado
+Vibración elevada,7,24.9,4780000,3.5571428571428574,Bajo ambos cortes
+Caída de presión,5,20.4,2960000,4.08,Bajo ambos cortes
+Fuga interna,5,21.1,2430000,4.220000000000001,Bajo ambos cortes
+Sobretemperatura de aceite,5,47.6,9950000,9.52,Prolongado
+Incrustación,3,30.7,3250000,10.233333333333333,Prolongado
+Respuesta lenta,3,8,1100000,2.6666666666666665,Bajo ambos cortes
+Fuga en tubos,2,18.5,3950000,9.25,Prolongado
+Temperatura de estator alta,1,4.6,820000,4.6,Bajo ambos cortes

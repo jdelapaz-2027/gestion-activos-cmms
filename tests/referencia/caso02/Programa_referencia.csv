@@ -1,0 +1,5 @@
+﻿OT_simulada,Equipo,Especialidad,Fecha_ventana,Desde,Hasta,Tecnicos_simultaneos,Duracion_h,HH_pendientes
+TF-01,U-810-P-101,Mecánica,2026-01-05,08:00,11:00,2,3,6
+TF-05,U-840-V-301,Instrumentación,2026-01-06,09:00,13:00,1,4,4
+TF-07,U-860-M-501,Eléctrica,2026-01-07,11:00,13:00,2,2,4
+TF-10,U-830-K-201,Mecánica,2026-01-09,08:00,11:00,3,3,9

@@ -1,0 +1,11 @@
+﻿OT_simulada,Equipo,Alcance_preliminar,Especialidad,Tecnicos_simultaneos,Duracion_h,HH_pendientes,Fecha_ventana,Desde,Hasta,Fecha_limite,Prioridad_registrada,Materiales_listos,Permisos_listos,Alcance_listo
+TF-01,U-810-P-101,Revisión y corrección de fuga de sello de la bomba de captación,Mecánica,2,3,6,2026-01-05,08:00,11:00,2026-01-07,Alta,Sí,Sí,Sí
+TF-02,U-820-P-102,Diagnóstico de cavitación de la bomba de lavado,Mecánica,2,4,8,2026-01-05,09:00,13:00,2026-01-06,Alta,Sí,Sí,Sí
+TF-03,U-830-K-201,Revisión del circuito de aceite del compresor,Mecánica,3,2,6,2026-01-06,10:00,12:00,2026-01-07,Media,No,Sí,Sí
+TF-04,U-840-V-301,Calibración del posicionador de dosificación,Instrumentación,2,3,6,2026-01-06,08:00,11:00,2026-01-08,Muy alta,Sí,Sí,Sí
+TF-05,U-840-V-301,Prueba de respuesta y señal de la válvula de dosificación,Instrumentación,1,4,4,2026-01-06,09:00,13:00,2026-01-09,Muy alta,Sí,Sí,Sí
+TF-06,U-850-E-401,Limpieza y revisión del intercambiador del circuito auxiliar,Mecánica,2,5,10,2026-01-08,08:00,13:00,2026-01-09,Alta,Sí,No,Sí
+TF-07,U-860-M-501,Medición de corrientes y revisión de conexiones del motor,Eléctrica,2,2,4,2026-01-07,11:00,13:00,2026-01-08,Muy alta,Sí,Sí,Sí
+TF-08,U-860-M-501,Ensayo de aislamiento del motor de servicio,Eléctrica,2,3,6,2026-01-07,10:00,13:00,2026-01-09,Alta,Sí,Sí,Sí
+TF-09,U-840-V-301,Investigar fuga interna y completar alcance del actuador,Instrumentación,1,2,2,2026-01-08,13:00,15:00,2026-01-09,Muy alta,Sí,Sí,No
+TF-10,U-830-K-201,Revisión de fugas y condición del tren de aire de instrumentos,Mecánica,3,3,9,2026-01-09,08:00,11:00,2026-01-09,Media,Sí,Sí,Sí

@@ -1,0 +1,316 @@
+{
+  "caso": "Caso 02: planta de tratamiento de agua industrial",
+  "base": {
+    "brutos": 1504,
+    "duplicados_exactos": 8,
+    "excluidos_cronologia": 42,
+    "tratados": 1454,
+    "filas_cohorte": 600,
+    "avisos_cohorte": 600,
+    "pendientes_cohorte": 90,
+    "detencion_cohorte_h": 3044.7,
+    "costo_cohorte_CLP": 685177600,
+    "modos_cohorte": 17
+  },
+  "base_mas_lote": {
+    "brutos": 1508,
+    "duplicados_exactos": 9,
+    "excluidos_cronologia": 42,
+    "tratados": 1457,
+    "filas_cohorte": 601,
+    "avisos_cohorte": 601,
+    "pendientes_cohorte": 91,
+    "detencion_cohorte_h": 3054.3,
+    "costo_cohorte_CLP": 687657600,
+    "modos_cohorte": 17
+  },
+  "incidencias_base_tratada": {
+    "sin_fecha_fin": 60,
+    "inicio_fin_iguales": 12,
+    "detencion_mayor_duracion": 92
+  },
+  "lideres_pareto": {
+    "Avisos": "Fuga de aire",
+    "Detencion_h": "Obstrucción de impulsor",
+    "Costo_CLP": "Falla de aislamiento"
+  },
+  "corte_Jack_Knife_N": 35.294117647058826,
+  "corte_Jack_Knife_h_por_falla": 5.0745,
+  "pilotos": [
+    {
+      "Equipo": "U-810-P-101",
+      "Horas_requeridas": 6570,
+      "Horas_marcha": 6120.6,
+      "Horas_indisponibles": 268.3,
+      "Fallas_confirmadas": 24,
+      "Tasa_por_1000_h": 3.9211841976276833,
+      "MTBF_h": 255.025,
+      "Disponibilidad_fraccion": 0.9591628614916287,
+      "Disponibilidad_porcentaje": 95.91628614916287
+    },
+    {
+      "Equipo": "U-820-P-102",
+      "Horas_requeridas": 7300,
+      "Horas_marcha": 6937.3,
+      "Horas_indisponibles": 156.7,
+      "Fallas_confirmadas": 18,
+      "Tasa_por_1000_h": 2.5946693958744755,
+      "MTBF_h": 385.40555555555557,
+      "Disponibilidad_fraccion": 0.9785342465753425,
+      "Disponibilidad_porcentaje": 97.85342465753425
+    },
+    {
+      "Equipo": "U-830-K-201",
+      "Horas_requeridas": 5840,
+      "Horas_marcha": 5496.6,
+      "Horas_indisponibles": 144.6,
+      "Fallas_confirmadas": 15,
+      "Tasa_por_1000_h": 2.7289597205545246,
+      "MTBF_h": 366.44,
+      "Disponibilidad_fraccion": 0.9752397260273973,
+      "Disponibilidad_porcentaje": 97.52397260273973
+    },
+    {
+      "Equipo": "U-840-V-301",
+      "Horas_requeridas": 4380,
+      "Horas_marcha": 4087.5,
+      "Horas_indisponibles": 112.4,
+      "Fallas_confirmadas": 12,
+      "Tasa_por_1000_h": 2.9357798165137616,
+      "MTBF_h": 340.625,
+      "Disponibilidad_fraccion": 0.974337899543379,
+      "Disponibilidad_porcentaje": 97.4337899543379
+    },
+    {
+      "Equipo": "U-850-E-401",
+      "Horas_requeridas": 8760,
+      "Horas_marcha": 8461.8,
+      "Horas_indisponibles": 137.5,
+      "Fallas_confirmadas": 9,
+      "Tasa_por_1000_h": 1.0636034886194428,
+      "MTBF_h": 940.1999999999999,
+      "Disponibilidad_fraccion": 0.9843036529680366,
+      "Disponibilidad_porcentaje": 98.43036529680366
+    },
+    {
+      "Equipo": "U-860-M-501",
+      "Horas_requeridas": 5840,
+      "Horas_marcha": 5512.8,
+      "Horas_indisponibles": 82.3,
+      "Fallas_confirmadas": 6,
+      "Tasa_por_1000_h": 1.0883761427949499,
+      "MTBF_h": 918.8000000000001,
+      "Disponibilidad_fraccion": 0.9859075342465753,
+      "Disponibilidad_porcentaje": 98.59075342465754
+    }
+  ],
+  "criticidad": [
+    {
+      "Equipo": "U-810-P-101",
+      "Modo_escenario": "Fuga sello mecánico",
+      "Avisos_escenario": 11,
+      "Frecuencia_1_a_5": 5,
+      "Consecuencia_maxima": 3,
+      "Riesgo": 15,
+      "Clase": "Alto",
+      "Escalar_S_o_A_5": "No"
+    },
+    {
+      "Equipo": "U-820-P-102",
+      "Modo_escenario": "Cavitación",
+      "Avisos_escenario": 8,
+      "Frecuencia_1_a_5": 5,
+      "Consecuencia_maxima": 4,
+      "Riesgo": 20,
+      "Clase": "Crítico",
+      "Escalar_S_o_A_5": "No"
+    },
+    {
+      "Equipo": "U-830-K-201",
+      "Modo_escenario": "Sobretemperatura de aceite",
+      "Avisos_escenario": 5,
+      "Frecuencia_1_a_5": 5,
+      "Consecuencia_maxima": 3,
+      "Riesgo": 15,
+      "Clase": "Alto",
+      "Escalar_S_o_A_5": "No"
+    },
+    {
+      "Equipo": "U-840-V-301",
+      "Modo_escenario": "Falla de posicionamiento",
+      "Avisos_escenario": 4,
+      "Frecuencia_1_a_5": 4,
+      "Consecuencia_maxima": 5,
+      "Riesgo": 20,
+      "Clase": "Crítico",
+      "Escalar_S_o_A_5": "Sí"
+    },
+    {
+      "Equipo": "U-850-E-401",
+      "Modo_escenario": "Bajo intercambio térmico",
+      "Avisos_escenario": 3,
+      "Frecuencia_1_a_5": 4,
+      "Consecuencia_maxima": 4,
+      "Riesgo": 16,
+      "Clase": "Crítico",
+      "Escalar_S_o_A_5": "No"
+    },
+    {
+      "Equipo": "U-860-M-501",
+      "Modo_escenario": "Desbalance de corriente",
+      "Avisos_escenario": 2,
+      "Frecuencia_1_a_5": 3,
+      "Consecuencia_maxima": 5,
+      "Riesgo": 15,
+      "Clase": "Alto",
+      "Escalar_S_o_A_5": "Sí"
+    }
+  ],
+  "economia": [
+    {
+      "Equipo": "U-810-P-101",
+      "Modo_escenario": "Fuga sello mecánico",
+      "Avisos_cerrados_escenario": 11,
+      "H0_h": 56.9,
+      "C0_CLP": 12350000,
+      "H1_h": 25.605,
+      "L0_CLP": 19178000,
+      "L1_CLP": 10482600,
+      "Costo_anual_tratamiento_CLP": 1800000,
+      "Beneficio_neto_anual_CLP": 6895400
+    },
+    {
+      "Equipo": "U-820-P-102",
+      "Modo_escenario": "Cavitación",
+      "Avisos_cerrados_escenario": 7,
+      "H0_h": 47.2,
+      "C0_CLP": 7960000,
+      "H1_h": 27.866880000000002,
+      "L0_CLP": 14402800,
+      "L1_CLP": 9535029.120000001,
+      "Costo_anual_tratamiento_CLP": 2600000,
+      "Beneficio_neto_anual_CLP": 2267770.879999999
+    },
+    {
+      "Equipo": "U-830-K-201",
+      "Modo_escenario": "Sobretemperatura de aceite",
+      "Avisos_cerrados_escenario": 5,
+      "H0_h": 47.6,
+      "C0_CLP": 9950000,
+      "H1_h": 25.24704,
+      "L0_CLP": 23706400,
+      "L1_CLP": 14062394.559999999,
+      "Costo_anual_tratamiento_CLP": 5200000,
+      "Beneficio_neto_anual_CLP": 4444005.440000001
+    },
+    {
+      "Equipo": "U-840-V-301",
+      "Modo_escenario": "Falla de posicionamiento",
+      "Avisos_cerrados_escenario": 3,
+      "H0_h": 14,
+      "C0_CLP": 3280000,
+      "H1_h": 7.84,
+      "L0_CLP": 4410500,
+      "L1_CLP": 3257080,
+      "Costo_anual_tratamiento_CLP": 8000000,
+      "Beneficio_neto_anual_CLP": -6846580
+    },
+    {
+      "Equipo": "U-850-E-401",
+      "Modo_escenario": "Bajo intercambio térmico",
+      "Avisos_cerrados_escenario": 3,
+      "H0_h": 21.9,
+      "C0_CLP": 1860000,
+      "H1_h": 9.9645,
+      "L0_CLP": 3502500,
+      "L1_CLP": 2049337.5,
+      "Costo_anual_tratamiento_CLP": 1900000,
+      "Beneficio_neto_anual_CLP": -446837.5
+    },
+    {
+      "Equipo": "U-860-M-501",
+      "Modo_escenario": "Desbalance de corriente",
+      "Avisos_cerrados_escenario": 2,
+      "H0_h": 3.8,
+      "C0_CLP": 1290000,
+      "H1_h": 3.04,
+      "L0_CLP": 1488550,
+      "L1_CLP": 1448840,
+      "Costo_anual_tratamiento_CLP": 6500000,
+      "Beneficio_neto_anual_CLP": -6460290
+    }
+  ],
+  "backlog": [
+    {
+      "Especialidad": "Mecánica",
+      "HH_total": 39,
+      "HH_listas": 23,
+      "Capacidad_semanal_HH": 87,
+      "Semanas_backlog": 0.4482758620689655,
+      "Semanas_backlog_listo": 0.26436781609195403
+    },
+    {
+      "Especialidad": "Eléctrica",
+      "HH_total": 10,
+      "HH_listas": 10,
+      "Capacidad_semanal_HH": 62,
+      "Semanas_backlog": 0.16129032258064516,
+      "Semanas_backlog_listo": 0.16129032258064516
+    },
+    {
+      "Especialidad": "Instrumentación",
+      "HH_total": 12,
+      "HH_listas": 10,
+      "Capacidad_semanal_HH": 60,
+      "Semanas_backlog": 0.2,
+      "Semanas_backlog_listo": 0.16666666666666666
+    }
+  ],
+  "programa": [
+    {
+      "OT_simulada": "TF-01",
+      "Equipo": "U-810-P-101",
+      "Especialidad": "Mecánica",
+      "Fecha_ventana": "2026-01-05",
+      "Desde": "08:00",
+      "Hasta": "11:00",
+      "Tecnicos_simultaneos": "2",
+      "Duracion_h": "3",
+      "HH_pendientes": "6"
+    },
+    {
+      "OT_simulada": "TF-05",
+      "Equipo": "U-840-V-301",
+      "Especialidad": "Instrumentación",
+      "Fecha_ventana": "2026-01-06",
+      "Desde": "09:00",
+      "Hasta": "13:00",
+      "Tecnicos_simultaneos": "1",
+      "Duracion_h": "4",
+      "HH_pendientes": "4"
+    },
+    {
+      "OT_simulada": "TF-07",
+      "Equipo": "U-860-M-501",
+      "Especialidad": "Eléctrica",
+      "Fecha_ventana": "2026-01-07",
+      "Desde": "11:00",
+      "Hasta": "13:00",
+      "Tecnicos_simultaneos": "2",
+      "Duracion_h": "2",
+      "HH_pendientes": "4"
+    },
+    {
+      "OT_simulada": "TF-10",
+      "Equipo": "U-830-K-201",
+      "Especialidad": "Mecánica",
+      "Fecha_ventana": "2026-01-09",
+      "Desde": "08:00",
+      "Hasta": "11:00",
+      "Tecnicos_simultaneos": "3",
+      "Duracion_h": "3",
+      "HH_pendientes": "9"
+    }
+  ],
+  "cantidad_comprobaciones": 3286
+}

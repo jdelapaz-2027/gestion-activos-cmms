@@ -1,0 +1,7 @@
+﻿Equipo,Modo_escenario,Avisos_escenario,Frecuencia_1_a_5,Consecuencia_maxima,Riesgo,Clase,Escalar_S_o_A_5
+U-810-P-101,Fuga sello mecánico,11,5,3,15,Alto,No
+U-820-P-102,Cavitación,8,5,4,20,Crítico,No
+U-830-K-201,Sobretemperatura de aceite,5,5,3,15,Alto,No
+U-840-V-301,Falla de posicionamiento,4,4,5,20,Crítico,Sí
+U-850-E-401,Bajo intercambio térmico,3,4,4,16,Crítico,No
+U-860-M-501,Desbalance de corriente,2,3,5,15,Alto,Sí

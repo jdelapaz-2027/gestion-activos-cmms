@@ -1,0 +1,11 @@
+﻿Control,Base,Base_mas_lote,Cambio
+brutos,1504,1508,4
+duplicados_exactos,8,9,1
+excluidos_cronologia,42,42,0
+tratados,1454,1457,3
+filas_cohorte,600,601,1
+avisos_cohorte,600,601,1
+pendientes_cohorte,90,91,1
+detencion_cohorte_h,3044.7,3054.3,9.6
+costo_cohorte_CLP,685177600,687657600,2480000
+modos_cohorte,17,17,0

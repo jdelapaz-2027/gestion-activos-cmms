@@ -1,0 +1,85 @@
+﻿Aviso,OT,Equipo,Fecha_hora_ocurrencia,Modo_falla,Estado_al_corte
+9800001,7600001,U-810-P-101,2025-01-03 07:00,Fuga sello mecánico,Cerrado
+9800025,7600025,U-820-P-102,2025-01-03 07:00,Fuga sello mecánico,Cerrado
+9800043,7600043,U-830-K-201,2025-01-03 07:00,Sobretemperatura de aceite,Cerrado
+9800058,7600058,U-840-V-301,2025-01-03 07:00,Fuga interna,Cerrado
+9800070,7600070,U-850-E-401,2025-01-03 07:00,Bajo intercambio térmico,Cerrado
+9800079,7600079,U-860-M-501,2025-01-03 07:00,Desbalance de corriente,Cerrado
+9800013,7600013,U-810-P-101,2025-01-12 11:00,Fuga sello mecánico,Cerrado
+9800037,7600037,U-820-P-102,2025-01-12 11:00,Cavitación,Cerrado
+9800055,7600055,U-830-K-201,2025-01-12 11:00,Sobretemperatura de aceite,Cerrado
+9800002,7600002,U-810-P-101,2025-02-08 08:00,Fuga sello mecánico,Cerrado
+9800026,7600026,U-820-P-102,2025-02-08 08:00,Fuga sello mecánico,Cerrado
+9800044,7600044,U-830-K-201,2025-02-08 08:00,Caída de presión,Cerrado
+9800059,7600059,U-840-V-301,2025-02-08 08:00,Respuesta lenta,Cerrado
+9800071,7600071,U-850-E-401,2025-02-08 08:00,Fuga en tubos,Cerrado
+9800080,7600080,U-860-M-501,2025-02-08 08:00,Falla de aislamiento,Cerrado
+9800014,7600014,U-810-P-101,2025-02-17 12:00,Fuga sello mecánico,Cerrado
+9800038,7600038,U-820-P-102,2025-02-17 12:00,Cavitación,Cerrado
+9800056,7600056,U-830-K-201,2025-02-17 12:00,Caída de presión,Cerrado
+9800015,7600015,U-810-P-101,2025-03-05 13:00,Vibración elevada,Cerrado
+9800039,7600039,U-820-P-102,2025-03-05 13:00,Fuga sello mecánico,Cerrado
+9800003,7600003,U-810-P-101,2025-03-13 09:00,Obstrucción de impulsor,Cerrado
+9800027,7600027,U-820-P-102,2025-03-13 09:00,Pérdida de caudal,Cerrado
+9800045,7600045,U-830-K-201,2025-03-13 09:00,Fuga de aire,Cerrado
+9800060,7600060,U-840-V-301,2025-03-13 09:00,Falla de posicionamiento,Cerrado
+9800072,7600072,U-850-E-401,2025-03-13 09:00,Bajo intercambio térmico,Cerrado
+9800081,7600081,U-860-M-501,2025-03-13 09:00,Temperatura de estator alta,Cerrado
+9800016,7600016,U-810-P-101,2025-04-10 14:00,Fuga sello mecánico,Cerrado
+9800040,7600040,U-820-P-102,2025-04-10 14:00,Pérdida de caudal,Cerrado
+9800004,7600004,U-810-P-101,2025-04-18 10:00,Vibración elevada,Cerrado
+9800028,7600028,U-820-P-102,2025-04-18 10:00,Fuga sello mecánico,Cerrado
+9800046,7600046,U-830-K-201,2025-04-18 10:00,Caída de presión,Cerrado
+9800061,7600061,U-840-V-301,2025-04-18 10:00,Fuga interna,Cerrado
+9800073,7600073,U-850-E-401,2025-04-18 10:00,Bajo intercambio térmico,Cerrado
+9800082,7600082,U-860-M-501,2025-04-18 10:00,Falla de aislamiento,Cerrado
+9800005,7600005,U-810-P-101,2025-05-06 11:00,Fuga sello mecánico,Cerrado
+9800029,7600029,U-820-P-102,2025-05-06 11:00,Fuga sello mecánico,Cerrado
+9800047,7600047,U-830-K-201,2025-05-06 11:00,Caída de presión,Cerrado
+9800062,7600062,U-840-V-301,2025-05-06 11:00,Respuesta lenta,Cerrado
+9800074,7600074,U-850-E-401,2025-05-06 11:00,Fuga en tubos,Cerrado
+9800083,7600083,U-860-M-501,2025-05-06 11:00,Desbalance de corriente,Cerrado
+9800017,7600017,U-810-P-101,2025-05-15 07:00,Obstrucción de impulsor,Cerrado
+9800018,7600018,U-810-P-101,2025-06-03 08:00,Fuga sello mecánico,Cerrado
+9800006,7600006,U-810-P-101,2025-06-11 12:00,Obstrucción de impulsor,Cerrado
+9800030,7600030,U-820-P-102,2025-06-11 12:00,Cavitación,Cerrado
+9800048,7600048,U-830-K-201,2025-06-11 12:00,Sobretemperatura de aceite,Cerrado
+9800063,7600063,U-840-V-301,2025-06-11 12:00,Fuga interna,Cerrado
+9800075,7600075,U-850-E-401,2025-06-11 12:00,Incrustación,Cerrado
+9800019,7600019,U-810-P-101,2025-07-08 09:00,Fuga sello mecánico,Cerrado
+9800007,7600007,U-810-P-101,2025-07-16 13:00,Fuga sello mecánico,Cerrado
+9800031,7600031,U-820-P-102,2025-07-16 13:00,Cavitación,Cerrado
+9800049,7600049,U-830-K-201,2025-07-16 13:00,Fuga de aire,Cerrado
+9800064,7600064,U-840-V-301,2025-07-16 13:00,Fuga interna,Cerrado
+9800076,7600076,U-850-E-401,2025-07-16 13:00,Incrustación,Cerrado
+9800008,7600008,U-810-P-101,2025-08-04 14:00,Vibración elevada,Cerrado
+9800032,7600032,U-820-P-102,2025-08-04 14:00,Cavitación,Cerrado
+9800050,7600050,U-830-K-201,2025-08-04 14:00,Caída de presión,Cerrado
+9800065,7600065,U-840-V-301,2025-08-04 14:00,Falla de posicionamiento,Cerrado
+9800077,7600077,U-850-E-401,2025-08-04 14:00,Incrustación,Cerrado
+9800020,7600020,U-810-P-101,2025-08-13 10:00,Vibración elevada,Cerrado
+9800009,7600009,U-810-P-101,2025-09-09 07:00,Vibración elevada,Cerrado
+9800033,7600033,U-820-P-102,2025-09-09 07:00,Pérdida de caudal,Cerrado
+9800051,7600051,U-830-K-201,2025-09-09 07:00,Fuga de aire,Cerrado
+9800066,7600066,U-840-V-301,2025-09-09 07:00,Falla de posicionamiento,Cerrado
+9800021,7600021,U-810-P-101,2025-09-18 11:00,Vibración elevada,Cerrado
+9800022,7600022,U-810-P-101,2025-10-06 12:00,Fuga sello mecánico,Cerrado
+9800010,7600010,U-810-P-101,2025-10-14 08:00,Obstrucción de impulsor,Cerrado
+9800034,7600034,U-820-P-102,2025-10-14 08:00,Cavitación,Cerrado
+9800052,7600052,U-830-K-201,2025-10-14 08:00,Sobretemperatura de aceite,Cerrado
+9800067,7600067,U-840-V-301,2025-10-14 08:00,Fuga interna,Cerrado
+9800011,7600011,U-810-P-101,2025-11-19 09:00,Vibración elevada,Cerrado
+9800035,7600035,U-820-P-102,2025-11-19 09:00,Cavitación,Cerrado
+9800053,7600053,U-830-K-201,2025-11-19 09:00,Sobretemperatura de aceite,Cerrado
+9800068,7600068,U-840-V-301,2025-11-19 09:00,Respuesta lenta,Cerrado
+9800012,7600012,U-810-P-101,2025-12-07 10:00,Fuga sello mecánico,Cerrado
+9800036,7600036,U-820-P-102,2025-12-07 10:00,Pérdida de caudal,Cerrado
+9800054,7600054,U-830-K-201,2025-12-07 10:00,Fuga de aire,Cerrado
+9800078,7600078,U-850-E-401,2025-12-25 07:00,Fuga en tubos,Abierto
+9800057,7600057,U-830-K-201,2025-12-25 13:00,Caída de presión,Abierto
+9800041,7600041,U-820-P-102,2025-12-27 07:00,Fuga sello mecánico,Abierto
+9800023,7600023,U-810-P-101,2025-12-27 13:00,Obstrucción de impulsor,Abierto
+9800042,7600042,U-820-P-102,2025-12-28 08:00,Cavitación,Abierto
+9800069,7600069,U-840-V-301,2025-12-28 10:00,Falla de posicionamiento,Abierto
+9800084,7600084,U-860-M-501,2025-12-28 12:00,Temperatura de estator alta,Abierto
+9800024,7600024,U-810-P-101,2025-12-28 14:00,Obstrucción de impulsor,Abierto
