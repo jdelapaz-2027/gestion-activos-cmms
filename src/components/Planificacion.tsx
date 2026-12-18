@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import type { Ctx } from './ctx';
 import { Card, Field, Missing, Table, Tag, fmt, Plot, COLORS } from './ui';
-import { asignacionInicial, validarPrograma, faltantes, OTS_REFERENCIA, type Asignacion, type EstadoOT } from '../core/planning';
+import { asignacionInicial, validarPrograma, faltantes, type Asignacion, type EstadoOT } from '../core/planning';
 import { minToHhmm } from '../core/parse';
 import type { DetalleOT } from '../core/project';
 
@@ -9,6 +9,7 @@ export function Planificacion({ c }: { c: Ctx }) {
   const { res, p, setP } = c;
   const [otSel, setOtSel] = useState<string>('');
   if (!res.cartera.length || !res.capacidad.length) return <Missing need="04_Cartera_OT.csv y 05_Capacidad_semanal.csv" />;
+  const refIds = ((c.referencia?.programa as { OT_simulada: string }[] | undefined) ?? []).map((x) => x.OT_simulada);
   const asig = p.asignaciones ?? asignacionInicial(res.cartera);
   const v = validarPrograma(res.cartera, res.capacidad, asig);
   const setA = (id: string, patch: Partial<Asignacion>) => setP((x) => ({ ...x, asignaciones: (x.asignaciones ?? asignacionInicial(res.cartera)).map((a) => (a.id === id ? { ...a, ...patch } : a)) }));
@@ -37,8 +38,8 @@ export function Planificacion({ c }: { c: Ctx }) {
         scope="Programa propuesto y editable. No genera registros de ejecución reales."
         actions={
           <div className="row gap">
-            <button className="ghost" onClick={() => setP((x) => ({ ...x, asignaciones: asignacionInicial(res.cartera) }))} title={`Criterio: ${OTS_REFERENCIA.join(', ')} (programa de referencia factible)`}>
-              Programa de referencia
+            <button className="ghost" disabled={!refIds.length} onClick={() => setP((x) => ({ ...x, asignaciones: asignacionInicial(res.cartera, refIds) }))} title={refIds.length ? `Programa de la referencia: ${refIds.join(', ')}` : 'La referencia cargada no trae programa'}>
+              Programa de la referencia
             </button>
             <button className="ghost" onClick={() => setP((x) => ({ ...x, asignaciones: asignacionInicial(res.cartera, res.cartera.map((o) => o.id)) }))}>
               Programar toda la cartera (prueba)

@@ -1,0 +1,7 @@
+﻿Equipo,Modo_escenario,Accion_evaluable,Reduccion_frecuencia_fraccion,Reduccion_detencion_media_fraccion,Fraccion_detencion_con_perdida_productiva,Margen_perdido_CLP_por_h,Costo_anual_tratamiento_CLP
+U-810-P-101,Fuga sello mecánico,Corregir condición de sello y verificar alineación y montaje,0.4,0.25,0.75,160000,1800000
+U-820-P-102,Cavitación,"Revisar succión, nivel del estanque y restricciones del circuito",0.28,0.18,0.65,210000,2600000
+U-830-K-201,Sobretemperatura de aceite,Revisar refrigeración de aceite y condiciones de ventilación,0.32,0.22,0.85,340000,5200000
+U-840-V-301,Falla de posicionamiento,Evaluar actuador y control del posicionamiento de dosificación,0.2,0.3,0.95,85000,8000000
+U-850-E-401,Bajo intercambio térmico,Controlar ensuciamiento y revisar el régimen de limpieza,0.3,0.35,0.6,125000,1900000
+U-860-M-501,Desbalance de corriente,"Revisar alimentación y conexiones del motor, con control del riesgo eléctrico",0,0.2,0.55,95000,6500000

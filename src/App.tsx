@@ -25,7 +25,7 @@ const VISTAS: [string, string][] = [
   ['Validacion', 'Validación'],
 ];
 
-const LS_KEY = 'gestion-activos-proyecto-v1';
+const LS_KEY = 'gestion-activos-proyecto-v2';
 
 function vistaDeHash(): string {
   const h = decodeURIComponent(location.hash.replace('#', ''));
@@ -35,6 +35,13 @@ function vistaDeHash(): string {
 export default function App() {
   const [src, setSrc] = useState<SourceSet>({});
   const [vista, setVista] = useState(vistaDeHash());
+  const [tieneLocal] = useState<boolean>(() => {
+    try {
+      return !!localStorage.getItem(LS_KEY);
+    } catch {
+      return false;
+    }
+  });
   const [p, setPState] = useState<Proyecto>(() => {
     try {
       const raw = localStorage.getItem(LS_KEY);
@@ -47,6 +54,22 @@ export default function App() {
     }
     return proyectoVacio();
   });
+
+  /** Proyecto publicado junto a los datos (decisiones importadas desde el Excel del grupo). */
+  const cargarProyectoInicial = useCallback(async () => {
+    try {
+      const r = await fetch('./data/proyecto_inicial.json');
+      if (!r.ok) return false;
+      const v = validarProyecto(await r.json());
+      if (v.ok) {
+        setPState(v.proyecto);
+        return true;
+      }
+    } catch {
+      /* sin proyecto inicial */
+    }
+    return false;
+  }, []);
   const [referencia, setRef] = useState<Record<string, unknown> | null>(null);
   const [referenciaNombre, setRefNombre] = useState('');
   const [msg, setMsg] = useState('');
@@ -84,10 +107,11 @@ export default function App() {
       setSrc(s);
       setP((x) => ({ ...x, aplicarLote: false }));
       try {
-        const r = await fetch('./referencia/caso02.json');
+        const r = await fetch('./referencia/referencia.json');
         if (r.ok) {
-          setRef(await r.json());
-          setRefNombre('Caso 02 · Resultados_esperados.json');
+          const j = await r.json();
+          setRef(j);
+          setRefNombre(String(j.caso ?? 'referencia.json'));
         }
       } catch {
         /* sin referencia */
@@ -100,7 +124,8 @@ export default function App() {
 
   useEffect(() => {
     cargarCaso();
-  }, [cargarCaso]);
+    if (!tieneLocal) cargarProyectoInicial();
+  }, [cargarCaso, cargarProyectoInicial, tieneLocal]);
 
   const cargarArchivos = async (files: FileList) => {
     const s: SourceSet = {};
@@ -143,9 +168,10 @@ export default function App() {
       }
     });
   const restaurar = () => {
-    if (!confirm('¿Restaurar el caso? Se borran decisiones, supuestos editados y programa del proyecto local (guarda antes si los necesitas).')) return;
+    if (!confirm('¿Restaurar el caso? Se reemplazan las decisiones, supuestos editados y programa locales por el proyecto publicado (guarda antes si los necesitas).')) return;
     setPState(proyectoVacio());
     cargarCaso();
+    cargarProyectoInicial();
   };
 
   const c: Ctx = { src, res, base, conLote, p, setP, referencia, setReferencia: (r, n) => { setRef(r); setRefNombre(n); }, referenciaNombre, ir };

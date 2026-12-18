@@ -37,9 +37,9 @@ src/core/          motor: lectura, reglas y cálculos (funciones puras, sin inte
   project.ts       proyecto local exportable a JSON con versión de esquema (P07)
   engine.ts        orquestador y lote 07 en copia de trabajo (P08)
 src/components/    vistas y gráficos (Plotly.js)
-public/data/       los ocho CSV del caso (copiados desde Adjuntos_CMMS)
-public/referencia/ resultados esperados para la vista Validación (separados del cálculo)
-tests/             pruebas contra la referencia (tests/referencia/)
+public/data/       los ocho CSV del caso del grupo y proyecto_inicial.json (decisiones importadas del Excel)
+public/referencia/ referencia.json: valores del Excel del grupo para la vista Validación (separados del cálculo)
+tests/             pruebas: caso del grupo contra su Excel y Caso 02 del profesor (tests/fixtures/caso02)
 docs/              sitio generado para GitHub Pages (incluye .nojekyll)
 ```
 
@@ -67,11 +67,13 @@ docs/              sitio generado para GitHub Pages (incluye .nojekyll)
 
 ## Validación
 
-`npm test` ejecuta 26 pruebas del motor contra los valores esperados del Caso 02 (`tests/referencia/caso02/`): controles base y base + lote, incidencias, indicadores de los seis pilotos, líderes de Pareto, cortes y cuadrantes del Jack Knife, criticidad, backlog, programa de referencia y economía. También prueba denominador cero, eventos abiertos, fuentes faltantes, cero válido frente a supuesto ausente y reaplicación del lote.
+`npm test` ejecuta 32 pruebas: 6 comparan el caso del grupo con los valores de su Excel (`tests/referencia/grupo/`) y 26 comparan el motor con los valores esperados del Caso 02 del profesor (`tests/referencia/caso02/`): controles base y base + lote, incidencias, indicadores de los seis pilotos, líderes de Pareto, cortes y cuadrantes del Jack Knife, criticidad, backlog, programa de referencia y economía. También prueba denominador cero, eventos abiertos, fuentes faltantes, cero válido frente a supuesto ausente y reaplicación del lote.
 
 Tolerancias: conteos y decisiones exactos; sumas y cortes 0,000001; dinero 1 CLP.
 
-Para usar **su propio caso**: reemplazar los CSV de `public/data/` y crear un JSON de referencia con el formato de `public/referencia/caso02.json` usando los valores de su Excel validado (se puede cargar desde la vista Validación sin recompilar). En `tests/` agregar una carpeta de referencia equivalente.
+**Diferencia conocida con el Excel del grupo:** el Excel conserva las 106 OT con fin anterior al inicio (1.587 tratados); la plataforma las excluye según la guía P01 (1.481). La cohorte, los indicadores, la criticidad, el backlog, el programa y la economía coinciden.
+
+Para cambiar de caso: reemplazar los CSV de `public/data/` y crear un JSON de referencia con el formato de `public/referencia/caso02.json` usando los valores de su Excel validado (se puede cargar desde la vista Validación sin recompilar). En `tests/` agregar una carpeta de referencia equivalente.
 
 ## Publicar en GitHub Pages (main /docs)
 

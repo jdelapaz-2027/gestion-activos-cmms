@@ -142,7 +142,8 @@ describe('Backlog y programa (P05)', () => {
     }
   });
   it('el programa de referencia es factible con 4 OT y 23 HH', () => {
-    const v = validarPrograma(base.cartera, base.capacidad, asignacionInicial(base.cartera));
+    const ids = REF.programa.map((p: { OT_simulada: string }) => p.OT_simulada);
+    const v = validarPrograma(base.cartera, base.capacidad, asignacionInicial(base.cartera, ids));
     expect(v.programadas.map((p) => p.ot.id)).toEqual(REF.programa.map((p: { OT_simulada: string }) => p.OT_simulada));
     expect(v.HHtotal).toBe(23);
     expect(v.problemas).toEqual([]);

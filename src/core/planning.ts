@@ -126,15 +126,14 @@ export interface ValidacionPrograma {
   factible: boolean;
 }
 
-export const OTS_REFERENCIA = ['TF-01', 'TF-05', 'TF-07', 'TF-10'];
-
-export function asignacionInicial(ots: OT[], programadas: string[] = OTS_REFERENCIA): Asignacion[] {
+/** Sin programa por defecto: el programa viene del proyecto (Excel importado) o lo arma el usuario. */
+export function asignacionInicial(ots: OT[], programadas: string[] = []): Asignacion[] {
   return ots.map((o) => ({
     id: o.id,
     estado: programadas.includes(o.id) ? 'Programada' : o.lista ? 'Diferida' : 'Retenida',
     fecha: o.fechaVentana,
     inicio: minToHhmm(o.desde),
-    motivo: programadas.includes(o.id) ? '' : o.lista ? 'Fuera del programa propuesto' : faltantes(o).join(', ') + ' pendiente(s)',
+    motivo: programadas.includes(o.id) ? '' : o.lista ? 'Lista; sin programar' : faltantes(o).join(', ') + ' pendiente(s)',
     accion: programadas.includes(o.id) ? '' : o.lista ? 'Reevaluar en la próxima semana' : 'Completar preparación antes de programar',
   }));
 }

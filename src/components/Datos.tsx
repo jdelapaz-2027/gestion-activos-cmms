@@ -17,7 +17,7 @@ export function Datos({ c, onCargarCaso, onCargarArchivos, onLote }: { c: Ctx; o
     <div className="grid">
       <Card title="Fuentes de datos" scope="Los cálculos se ejecutan en este navegador; los archivos no se envían a ningún servidor.">
         <div className="row gap">
-          <button onClick={onCargarCaso}>Cargar caso de ejemplo</button>
+          <button onClick={onCargarCaso}>Cargar datos publicados del caso</button>
           <label className="button">
             Cargar mis CSV
             <input type="file" accept=".csv" multiple hidden onChange={(e) => e.target.files && onCargarArchivos(e.target.files)} />

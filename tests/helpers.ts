@@ -2,15 +2,15 @@ import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { loadSource, SOURCES, SOURCE_KEYS, type SourceSet } from '../src/core/sources';
 
-export const DATA = join(__dirname, '..', 'public', 'data');
+export const DATA = join(__dirname, 'fixtures', 'caso02');
 export const REF = join(__dirname, 'referencia', 'caso02');
 
-export function cargarCaso(omitir: string[] = []): SourceSet {
+export function cargarCaso(omitir: string[] = [], dir = DATA): SourceSet {
   const s: SourceSet = {};
   for (const k of SOURCE_KEYS) {
     if (omitir.includes(k)) continue;
     const name = SOURCES[k].name;
-    s[k] = loadSource(k, readFileSync(join(DATA, name), 'utf-8'), name);
+    s[k] = loadSource(k, readFileSync(join(dir, name), 'utf-8'), name);
   }
   return s;
 }

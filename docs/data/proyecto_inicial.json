@@ -1,0 +1,218 @@
+{
+  "schemaVersion": 1,
+  "nombre": "Proyecto del grupo · importado desde el Excel",
+  "guardado": "2026-12-18T18:29:21",
+  "fuentes": [],
+  "aplicarLote": false,
+  "filtro": {
+    "areas": [],
+    "familias": [],
+    "equipos": []
+  },
+  "fmeca": [
+    {
+      "id": "M-01",
+      "Equipo": "U-100-P-029",
+      "funcion": "Transferir producto al circuito de alimentación a 120 m³/h a 5,0–5,6 bar",
+      "estandar": "120 m³/h a 5,0–5,6 bar",
+      "fallaFuncional": "Pérdida de contención y reducción de alimentación",
+      "modo": "Fuga sello mecánico",
+      "efecto": "Pérdida de contención en el eje, caída de presión y reducción del caudal",
+      "consecuencia": "pérdida de contención y reducción de alimentación al proceso",
+      "controles": "Inspección visual de fugas por ruta de operación y monitoreo de presión/Caudal en sala de control",
+      "fuente": "Registros historicos de eventos confimados en registro de fallas confirmadas y escenario critico en tmaestro",
+      "incertidumbre": "Intervalo P-F acreditado, verificación de bandeja de contención/drenaje, método de validación y validación por Seguridad/Ingeniería.",
+      "estado": "Decisión del equipo",
+      "rcm": {
+        "H": {
+          "r": "Sí",
+          "evidencia": "Excel Decision_RCM!D5/I5: La pérdida de contención es evidente en operación normal (H=Sí). El derrame de fluido/lubricante genera riesgo de caída/lesión (S=Sí) y afectación ambiental/contención (E=Sí), por lo que sigue rama S/E según FMECA."
+        },
+        "S": {
+          "r": "Sí",
+          "evidencia": "S=Sí y E=Sí en Decision_RCM!D5 (rama S/E)"
+        },
+        "S1": {
+          "r": "Sí",
+          "evidencia": "Decision_RCM!G5/H5 (provisional): Provisional: existe señal visual/operativa de fuga incipiente (goteo/humedad), pero falta acreditar intervalo P-F y eficacia para reducir riesgo de resbalamiento/derrame a nivel tolerable."
+        }
+      },
+      "accion": "Si hay fuga activa no contenida: Operación aísla según procedimiento, se contiene el derrame y se avisa a Prevención de Riesgos. Escalar a Ingeniería de Confiabilidad si la fuga se repite antes del intervalo validado o si la contención no es suficiente.",
+      "tarea": "Inspeccionar sello mecánico y bandeja/drenaje de U-100-P-029 (visual de goteo y presión de sello); registrar tasa de fuga, estado de contención y fotografías.",
+      "senal": "Variable: goteo/fuga y presión de sello; margen P-F no acreditado en historial. Validar con inspección de terreno, contención y criterio de Seguridad/Confiabilidad.",
+      "umbral": "Registro completo sin fuga activa no contenida (o aviso/OT generada si supera umbral) y firma de verificación de contención.",
+      "intervalo": "Provisional, revisión inicial de ruta e hito de validación de intervalo P-F; disparador ante goteo visible o caída de presión de sello).",
+      "intervaloPropuesto": true,
+      "datosFaltantes": "Intervalo P-F acreditado, verificación de bandeja de contención/drenaje, método de validación y validación por Seguridad/Ingeniería.",
+      "ot": "TF-02"
+    },
+    {
+      "id": "M-02",
+      "Equipo": "U-100-P-029",
+      "funcion": "Transferir producto al circuito de alimentación a 120 m³/h a 5,0–5,6 bar",
+      "estandar": "120 m³/h a 5,0–5,6 bar",
+      "fallaFuncional": "incapacidad de mantener operación continua, detención por alta temperatura o daño en rodamietno",
+      "modo": "Temperatura rodamiento alta",
+      "efecto": "Sobrecalentamiento del conjunto rotativo, aumento de fricción y vibración, con posible paradaa forzada",
+      "consecuencia": "Interrupción del bombeo de alimentación y riesgo de daño mayor en rodamientos o eje",
+      "controles": "Medición periodica de temperatura, termografia o pirometro, nivel de aceite y análisis de vibraciones",
+      "fuente": "Regitros de ocurrencia de fallas en fallas confirmadas",
+      "incertidumbre": "Umbral de alarma (°C / mm/s), intervalo P-F validado en terreno, HH predictivo y validación por Ingeniería de Confiabilidad.",
+      "estado": "Decisión del equipo",
+      "rcm": {
+        "H": {
+          "r": "Sí",
+          "evidencia": "Excel Decision_RCM!D6/I6: La pérdida de función térmica/rotativa es evidente por alarma o inspección (H=Sí). Sin lesión ni infracción ambiental bajo el escenario base (S=No; E=No), pero afecta disponibilidad/capacidad operacional (O=Sí)."
+        },
+        "S": {
+          "r": "No",
+          "evidencia": "S=No; E=No en Decision_RCM!D6"
+        },
+        "O": {
+          "r": "Sí",
+          "evidencia": "O=Sí en Decision_RCM!D6"
+        },
+        "O1": {
+          "r": "Sí",
+          "evidencia": "Decision_RCM!G6/H6 (provisional): Provisional: existe precursor térmico/vibratorio medible antes de falla funcional, pero falta calibrar umbral de alarma y validar intervalo P-F."
+        }
+      },
+      "accion": "Coordinar con Operación para acceso seguro a puntos de medición; escalar a Ingeniería si la tendencia supera límite de alerta.",
+      "tarea": "Monitorear rodamientos de U-100-P-029 mediante termografía y vibración; registrar temperatura (°C), espectros/valores globales y tendencia.",
+      "senal": "Variable: temperatura superficial y vibración en alojamientos; margen P-F pendiente. Validar con umbrales de fabricante/norma y calibración de ruta.",
+      "umbral": "Termograma y reporte de vibración archivados con estado normal/alerta definido y criterio de acción documentado.",
+      "intervalo": "Provisional, revisión inicial de ruta e hito de validación de intervalo P-F; disparador ante alza sostenida de temperatura o vibración).",
+      "intervaloPropuesto": true,
+      "datosFaltantes": "Umbral de alarma (°C / mm/s), intervalo P-F validado en terreno, HH predictivo y validación por Ingeniería de Confiabilidad.",
+      "ot": ""
+    }
+  ],
+  "otDetalle": {
+    "TF-02": {
+      "fmecaId": "M-01",
+      "alcance": "Sello mecánico, bandeja y drenaje de contención; presión y caudal de descarga en operación. Límite: no incluye el cambio del sello. Si la fuga supera el criterio de aceptación, se genera una OT correctiva nueva.",
+      "secuencia": "1) Condiciones previas: permiso de trabajo, coordinación con Operación (equipo sin respaldo total), EPP y kit de contención en terreno. 2) Ejecución: inspección visual del sello, medición de la tasa de fuga (mL/min o gotas/min) y revisión de la bandeja y el drenaje. 3) Verificación: prueba de estanqueidad en operación, con registro de presión (5,0–5,6 bar) y caudal (120 m³/h). 4) Registro y retorno: fotos y valores en el CMMS, entrega a Operación y aviso si no aprueba.",
+      "competencias": "Mecánica: 2 técnicos simultáneos con competencia en sellos mecánicos; responsable: técnico mecánico líder. Operador de planta para la coordinación de la prueba.",
+      "materiales": "Linterna, cronómetro y probeta para la tasa de fuga, manómetro calibrado, kit de contención y absorbentes, EPP. No se requieren repuestos para la inspección; verificar el sello de repuesto como repuesto crítico.",
+      "permisos": "Permiso de trabajo vigente; coordinación con Operación de Destilación Atmosférica; delimitación del área por riesgo de derrame (Seguridad = 4, Ambiente = 4).",
+      "aceptacion": "Sin fuga visible o tasa de fuga ≤ límite del fabricante del sello (fuente pendiente: hoja de datos del sello o Ingeniería); presión 5,0–5,6 bar y caudal ≥ 120 m³/h durante la prueba; bandeja sin acumulación.",
+      "responsable": "Técnico mecánico líder; verifica el supervisor mecánico"
+    }
+  },
+  "asignaciones": [
+    {
+      "id": "TF-01",
+      "estado": "Programada",
+      "fecha": "2026-01-05",
+      "inicio": "08:00",
+      "motivo": "Programada: escenario U-600-P-009 de mayor riesgo (20, Crítico) y fecha límite más cercana (07-01). Compite con TF-02 por la misma ventana y dotación.",
+      "accion": ""
+    },
+    {
+      "id": "TF-02",
+      "estado": "Diferida",
+      "fecha": "2026-01-05",
+      "inicio": "08:00",
+      "motivo": "Diferida por capacidad: comparte la única ventana (05-01 08:00-12:00) con TF-01 y entre ambas suman 4 técnicos (máx. 2) y 16 HH (cap. 12). Alternativa que requiere autorización de Operación: 08-01 08:00-12:00 (Mecánica libre, antes del límite 09-01). Vinculada a M-01.",
+      "accion": ""
+    },
+    {
+      "id": "TF-03",
+      "estado": "Retenida",
+      "fecha": "2026-01-06",
+      "inicio": "10:00",
+      "motivo": "Retenida: materiales no listos (kit de sello). Acción: Bodega confirma la entrega del kit; se reevalúa en la próxima programación.",
+      "accion": ""
+    },
+    {
+      "id": "TF-04",
+      "estado": "Programada",
+      "fecha": "2026-01-06",
+      "inicio": "08:00",
+      "motivo": "Programada: U-500-P-028 concentra el mal actor «Temperatura rodamiento alta» (riesgo 15). Compite con TF-05 (1 instrumentista); se prioriza por riesgo.",
+      "accion": ""
+    },
+    {
+      "id": "TF-05",
+      "estado": "Diferida",
+      "fecha": "2026-01-06",
+      "inicio": "08:00",
+      "motivo": "Diferida por dotación: el instrumentista está ocupado con TF-04 en la misma ventana. Su límite (06-01) vence: Planificación debe solicitar una nueva ventana a Operación y registrar el riesgo aceptado.",
+      "accion": ""
+    },
+    {
+      "id": "TF-06",
+      "estado": "Retenida",
+      "fecha": "2026-01-07",
+      "inicio": "08:00",
+      "motivo": "Retenida: falta el permiso. U-100-K-008 tiene Seguridad = 5 y se escala: Prevención de Riesgos libera el permiso y Confiabilidad revisa el control de fugas antes del 07-01. Dejarla fuera no elimina la consecuencia.",
+      "accion": ""
+    },
+    {
+      "id": "TF-07",
+      "estado": "Programada",
+      "fecha": "2026-01-07",
+      "inicio": "08:00",
+      "motivo": "Programada: lista, dentro de ventana y turno; usa 3 de 6 HH eléctricas del día.",
+      "accion": ""
+    },
+    {
+      "id": "TF-08",
+      "estado": "Diferida",
+      "fecha": "2026-01-07",
+      "inicio": "10:00",
+      "motivo": "Diferida: es el ensayo previo al retorno a servicio de U-100-P-029 y depende de TF-02; además TF-07 + TF-08 suman 7 HH > 6 HH eléctricas del 07-01.",
+      "accion": ""
+    },
+    {
+      "id": "TF-09",
+      "estado": "Retenida",
+      "fecha": "2026-01-08",
+      "inicio": "08:00",
+      "motivo": "Retenida: falta el alcance. U-100-K-008 (S = 5) requiere escalamiento: Ingeniería define el alcance de la inspección del sello antes del 08-01 y se revisa en el comité semanal.",
+      "accion": ""
+    },
+    {
+      "id": "TF-10",
+      "estado": "Programada",
+      "fecha": "2026-01-09",
+      "inicio": "08:00",
+      "motivo": "Programada: lista; 2 técnicos × 5 h = 10 HH ≤ 12 HH; dentro de la ventana 08:00-14:00.",
+      "accion": ""
+    }
+  ],
+  "supuestos": {},
+  "seguimiento": [
+    {
+      "id": "SEG-01",
+      "tipo": "Efecto",
+      "nombre": "Tasa de fallas del modo Fuga sello mecánico en U-100-P-029",
+      "formula": "1.000 × eventos confirmados de U-100-P-029 con modo Fuga sello mecánico / horas de marcha del equipo en la misma ventana",
+      "fuente": "tFallas (CSV 03) y tParte (CSV 02); ventana base 2025",
+      "unidad": "fallas/1.000 h",
+      "lineaBase": "0,286",
+      "meta": "0,215",
+      "responsable": "Ingeniero de Confiabilidad",
+      "plazo": "12 meses desde la implementación (revisión semestral)",
+      "frecuencia": "Semestral",
+      "accionDesvio": "Si no baja hacia la meta: investigar causa raíz del sello (montaje, lavado, alineación) y revisar la tarea a condición M-01",
+      "ejecucionObservada": "Sin ejecución observada: el programa es una propuesta"
+    },
+    {
+      "id": "SEG-02",
+      "tipo": "Ejecución",
+      "nombre": "Cumplimiento de la tarea a condición M-01 con aceptación aprobada",
+      "formula": "Inspecciones M-01 terminadas con aceptación aprobada / inspecciones M-01 programadas en la misma ventana × 100",
+      "fuente": "Registros de OT del CMMS (cierre y criterio de aceptación de OT_Detalle)",
+      "unidad": "%",
+      "lineaBase": "Línea base no disponible; levantar desde los registros de OT del CMMS (2026)",
+      "meta": "100 %",
+      "responsable": "Supervisor de mantenimiento mecánico",
+      "plazo": "Mensual desde enero de 2026",
+      "frecuencia": "Mensual",
+      "accionDesvio": "Si es menor que la meta: identificar la restricción (permiso, ventana o dotación) y reprogramar; escalar a Planificación si se repite 2 meses",
+      "ejecucionObservada": "Sin ejecución observada: el programa es una propuesta"
+    }
+  ],
+  "notas": "Decisiones importadas desde EXCEL_FINAL_completo.xlsx (Criticidad_FMECA, Decision_RCM, Programa, OT_Detalle)."
+}

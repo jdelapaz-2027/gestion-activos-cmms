@@ -13,7 +13,10 @@ export function Resumen({ c }: { c: Ctx }) {
 
   // Recomendación: escenario de mayor riesgo (desempate: escalamiento, luego eventos)
   const esc = [...res.criticidad].filter((e) => e.riesgo !== null).sort((a, b) => b.riesgo! - a.riesgo! || Number(b.escalar) - Number(a.escalar) || b.eventos - a.eventos);
-  const top = esc[0];
+  const mayor = esc[0];
+  // Si el equipo ya eligió un activo en el FMECA, la recomendación sigue esa decisión; si no, el escenario de mayor riesgo.
+  const elegido = p.fmeca.length ? esc.find((e) => e.Equipo === p.fmeca[0].Equipo) : undefined;
+  const top = elegido ?? mayor;
   const trat = top && res.tratamientos.find((t) => t.Equipo === top.Equipo && t.Modo_escenario === top.Modo_escenario);
   const eco = trat && res.cohorteGlobal ? evaluar(trat, res.cohorteGlobal.cohorte, p.supuestos[`${trat.Equipo}|${trat.Modo_escenario}`] ?? trat.supuestos) : null;
   const asig = p.asignaciones ?? asignacionInicial(res.cartera);
@@ -62,7 +65,12 @@ export function Resumen({ c }: { c: Ctx }) {
               <p>
                 Riesgo {top.riesgo} = frecuencia {top.frecuencia} × consecuencia {top.consecuenciaMax} → <Tag tone={top.clase === 'Crítico' ? 'bad' : 'warn'}>{top.clase}</Tag> {top.escalar && <Tag tone="bad">Escalar: S o A = 5</Tag>}
               </p>
-              <p className="muted">{top.eventos} eventos confirmados en 2025 (CSV 03). Otros escenarios con igual riesgo: {esc.filter((e) => e !== top && e.riesgo === top.riesgo).map((e) => e.Equipo).join(', ') || 'ninguno'}.</p>
+              <p className="muted">{top.eventos} eventos confirmados en 2025 (CSV 03). {elegido ? 'Activo elegido por el equipo en el FMECA.' : 'Escenario de mayor riesgo de la matriz.'}</p>
+              {elegido && mayor && mayor !== elegido && (
+                <p className="muted">
+                  Mayor riesgo de la matriz: {mayor.Equipo} · {mayor.Modo_escenario} (riesgo {mayor.riesgo}, {mayor.clase}); ver su OT en Planificación.
+                </p>
+              )}
             </div>
             <div>
               <h4>Fundamento económico (estimación)</h4>

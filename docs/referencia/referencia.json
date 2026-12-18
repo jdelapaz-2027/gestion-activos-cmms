@@ -1,0 +1,196 @@
+{
+  "caso": "Excel del grupo (EXCEL_FINAL_completo.xlsx)",
+  "fuente": "Valores calculados en el Excel validado del grupo. La plataforma los compara sin usarlos para calcular.",
+  "base": {
+    "brutos": 1587,
+    "duplicados_exactos": 0,
+    "excluidos_cronologia": 106,
+    "tratados": 1587,
+    "filas_cohorte": 327,
+    "avisos_cohorte": 327,
+    "pendientes_cohorte": 55,
+    "detencion_cohorte_h": 2580.5,
+    "costo_cohorte_CLP": 511950484,
+    "modos_cohorte": 42
+  },
+  "base_mas_lote": {
+    "brutos": 1591,
+    "duplicados_exactos": 1,
+    "avisos_cohorte": 328,
+    "filas_cohorte": 328,
+    "pendientes_cohorte": 56,
+    "detencion_cohorte_h": 2586.5,
+    "costo_cohorte_CLP": 513150484,
+    "modos_cohorte": 42
+  },
+  "incidencias_base_tratada": {
+    "detencion_mayor_duracion": 129
+  },
+  "lideres_pareto": {
+    "Avisos": "Temperatura rodamiento alta",
+    "Detencion_h": "Vibración alta",
+    "Costo_CLP": "Temperatura rodamiento alta"
+  },
+  "corte_Jack_Knife_N": 7.78571428571429,
+  "corte_Jack_Knife_h_por_falla": 7.8914373088685,
+  "pilotos": [
+    {
+      "Equipo": "U-600-P-009",
+      "Horas_marcha": 5505.5,
+      "Fallas_confirmadas": 13,
+      "Tasa_por_1000_h": 2.36127508854782,
+      "MTBF_h": 423.5,
+      "Disponibilidad_fraccion": 0.969092465753425
+    },
+    {
+      "Equipo": "U-100-P-029",
+      "Horas_marcha": 6983.8,
+      "Fallas_confirmadas": 10,
+      "Tasa_por_1000_h": 1.43188522008076,
+      "MTBF_h": 698.38,
+      "Disponibilidad_fraccion": 0.977780821917808
+    },
+    {
+      "Equipo": "U-300-P-036",
+      "Horas_marcha": 5584.6,
+      "Fallas_confirmadas": 9,
+      "Tasa_por_1000_h": 1.61157468753357,
+      "MTBF_h": 620.511111111111,
+      "Disponibilidad_fraccion": 0.98263698630137
+    },
+    {
+      "Equipo": "U-500-P-028",
+      "Horas_marcha": 4131.7,
+      "Fallas_confirmadas": 9,
+      "Tasa_por_1000_h": 2.17828012682431,
+      "MTBF_h": 459.077777777778,
+      "Disponibilidad_fraccion": 0.978470319634703
+    },
+    {
+      "Equipo": "U-300-K-010",
+      "Horas_marcha": 6976.1,
+      "Fallas_confirmadas": 5,
+      "Tasa_por_1000_h": 0.716732844999355,
+      "MTBF_h": 1395.22,
+      "Disponibilidad_fraccion": 0.97672602739726
+    },
+    {
+      "Equipo": "U-100-K-008",
+      "Horas_marcha": 6253.8,
+      "Fallas_confirmadas": 4,
+      "Tasa_por_1000_h": 0.639611116441204,
+      "MTBF_h": 1563.45,
+      "Disponibilidad_fraccion": 0.97531202435312
+    }
+  ],
+  "criticidad": [
+    {
+      "Equipo": "U-600-P-009",
+      "Modo_escenario": "Cavitación",
+      "Avisos_escenario": 6,
+      "Frecuencia_1_a_5": 5,
+      "Consecuencia_maxima": 4,
+      "Riesgo": 20,
+      "Clase": "Crítico",
+      "Escalar_S_o_A_5": "No"
+    },
+    {
+      "Equipo": "U-100-P-029",
+      "Modo_escenario": "Fuga sello mecánico",
+      "Avisos_escenario": 2,
+      "Frecuencia_1_a_5": 3,
+      "Consecuencia_maxima": 4,
+      "Riesgo": 12,
+      "Clase": "Alto",
+      "Escalar_S_o_A_5": "No"
+    },
+    {
+      "Equipo": "U-300-P-036",
+      "Modo_escenario": "Fuga sello mecánico",
+      "Avisos_escenario": 3,
+      "Frecuencia_1_a_5": 4,
+      "Consecuencia_maxima": 4,
+      "Riesgo": 16,
+      "Clase": "Crítico",
+      "Escalar_S_o_A_5": "No"
+    },
+    {
+      "Equipo": "U-500-P-028",
+      "Modo_escenario": "Temperatura rodamiento alta",
+      "Avisos_escenario": 5,
+      "Frecuencia_1_a_5": 5,
+      "Consecuencia_maxima": 3,
+      "Riesgo": 15,
+      "Clase": "Alto",
+      "Escalar_S_o_A_5": "No"
+    },
+    {
+      "Equipo": "U-300-K-010",
+      "Modo_escenario": "Alta temperatura descarga",
+      "Avisos_escenario": 2,
+      "Frecuencia_1_a_5": 3,
+      "Consecuencia_maxima": 4,
+      "Riesgo": 12,
+      "Clase": "Alto",
+      "Escalar_S_o_A_5": "No"
+    },
+    {
+      "Equipo": "U-100-K-008",
+      "Modo_escenario": "Falla sello",
+      "Avisos_escenario": 2,
+      "Frecuencia_1_a_5": 3,
+      "Consecuencia_maxima": 5,
+      "Riesgo": 15,
+      "Clase": "Alto",
+      "Escalar_S_o_A_5": "Sí"
+    }
+  ],
+  "economia": [
+    {
+      "Equipo": "U-100-P-029",
+      "Modo_escenario": "Fuga sello mecánico",
+      "Avisos_cerrados_escenario": 2,
+      "H0_h": 11.3,
+      "C0_CLP": 3778844,
+      "H1_h": 6.78,
+      "Beneficio_neto_anual_CLP": 446471
+    }
+  ],
+  "backlog": [
+    {
+      "Especialidad": "Mecánica",
+      "HH_total": 44,
+      "HH_listas": 26,
+      "Capacidad_semanal_HH": 60,
+      "Semanas_backlog": 0.733333333333333
+    },
+    {
+      "Especialidad": "Eléctrica",
+      "HH_total": 7,
+      "HH_listas": 7,
+      "Capacidad_semanal_HH": 30,
+      "Semanas_backlog": 0.233333333333333
+    },
+    {
+      "Especialidad": "Instrumentación",
+      "HH_total": 11,
+      "HH_listas": 7,
+      "Capacidad_semanal_HH": 30,
+      "Semanas_backlog": 0.366666666666667
+    }
+  ],
+  "programa": [
+    {
+      "OT_simulada": "TF-01"
+    },
+    {
+      "OT_simulada": "TF-04"
+    },
+    {
+      "OT_simulada": "TF-07"
+    },
+    {
+      "OT_simulada": "TF-10"
+    }
+  ]
+}
