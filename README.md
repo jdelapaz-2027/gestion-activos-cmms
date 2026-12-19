@@ -3,8 +3,8 @@
 Aplicación web estática (React + TypeScript + Vite) que carga los ocho CSV del caso, reproduce las reglas comprobadas en Excel y presenta calidad de datos, indicadores, Pareto, Jack Knife, criticidad, FMECA/RCM, backlog, programa, economía y validación. Todo el cálculo se ejecuta en el navegador: no hay servidor de cálculo y los archivos propios no salen del computador.
 
 - **Repositorio:** código, CSV del caso, pruebas y sitio compilado (`docs/`).
-- **Aplicación publicada:** `https://<usuario>.github.io/<repositorio>/` (después de activar Pages).
-- **Versión evaluada:** indicar el commit o etiqueta entregada (p. ej. `v1.0`).
+- **Aplicación publicada:** https://jdelapaz-2027.github.io/gestion-activos-cmms/
+- **Versión evaluada:** commit «Version final» del 18-12-2026.
 
 ## Requisitos
 
